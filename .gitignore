@@ -73,3 +73,129 @@ yarn-error.log
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+
+# 
+/node_modules
+.env
+# dependencies
+node_modules/
+
+# build files
+android/app/build/
+android/build/
+ios/build/
+
+# gradle
+.gradle/
+local.properties
+
+# keystore files
+*.jks
+*.keystore
+
+# env files
+.env
+.env.local
+.env.production
+
+# Expo
+.expo/
+dist/
+
+# logs
+npm-debug.log
+yarn-error.log
+
+# macOS
+.DS_Store
+
+# vscode
+.vscode/
+
+# Android Studio
+.idea/
+*.iml
+
+# ignore 
+# macOS
+.DS_Store
+
+# Xcode
+build/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+*.xccheckout
+*.moved-aside
+DerivedData/
+
+# Android/IntelliJ
+build/
+.idea/
+.gradle/
+local.properties
+*.iml
+*.hprof
+
+# node.js
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+# fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# VSCode
+.vscode/
+
+# Expo
+.expo/
+dist/
+
+# React Native bundle
+*.jsbundle
+
+# Environment files
+.env
+.env.local
+.env.development
+.env.production
+
+# Android signing keys
+*.jks
+*.keystore
+
+# Firebase
+google-services.json
+GoogleService-Info.plist
+
+# temporary files
+tmp/
+temp/
+
+# coverage
+coverage/
+
+# Metro
+.metro-health-check*
+
+# watchman
+.watchmanconfig
+
+Never upload publicly
+.env
+API secret keys
+Firebase admin keys
+.jks / signing key
+backend credentials
+payment gateway secret keys
