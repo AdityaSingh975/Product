@@ -77,9 +77,15 @@ android {
     buildToolsVersion rootProject.ext.buildToolsVersion
     compileSdk rootProject.ext.compileSdkVersion
 
+<<<<<<< HEAD
     namespace "com.e_app"
     defaultConfig {
         applicationId "com.e_app"
+=======
+    namespace "com.shoping_app"
+    defaultConfig {
+        applicationId "com.shoping_app"
+>>>>>>> 105e300122ba66bce839e5236f448f33a6ac4fe1
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1

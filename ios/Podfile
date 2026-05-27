@@ -14,7 +14,11 @@ if linkage != nil
   use_frameworks! :linkage => linkage.to_sym
 end
 
+<<<<<<< HEAD
 target 'E_App' do
+=======
+target 'Shoping_App' do
+>>>>>>> 105e300122ba66bce839e5236f448f33a6ac4fe1
   config = use_native_modules!
 
   use_react_native!(

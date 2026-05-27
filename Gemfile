@@ -14,4 +14,7 @@ gem 'bigdecimal'
 gem 'logger'
 gem 'benchmark'
 gem 'mutex_m'
+<<<<<<< HEAD
 gem 'nkf'
+=======
+>>>>>>> 105e300122ba66bce839e5236f448f33a6ac4fe1

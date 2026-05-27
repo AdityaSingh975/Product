@@ -73,6 +73,7 @@ yarn-error.log
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+<<<<<<< HEAD
 
 # 
 /node_modules
@@ -199,3 +200,7 @@ Firebase admin keys
 .jks / signing key
 backend credentials
 payment gateway secret keys
+=======
+.env
+/node_modules
+>>>>>>> 105e300122ba66bce839e5236f448f33a6ac4fe1

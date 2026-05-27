@@ -1,3 +1,7 @@
 <resources>
+<<<<<<< HEAD
     <string name="app_name">E_App</string>
+=======
+    <string name="app_name">Shoping_App</string>
+>>>>>>> 105e300122ba66bce839e5236f448f33a6ac4fe1
 </resources>
